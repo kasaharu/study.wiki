@@ -4,7 +4,7 @@
 ## スライド
 * https://speakerdeck.com/brn/deep-dive-into-typescript
 
-# メモ
+## メモ
 * TypeScript とは
     * EcmaScript proposal の機能を先取りした AltJS の一種
     * 型がある
