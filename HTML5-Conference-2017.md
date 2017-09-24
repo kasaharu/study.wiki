@@ -1,5 +1,7 @@
+# HTML5 Conference 2017
+* http://events.html5j.org/conference/2017/9/
 
-# キーノート
+# 基調講演
 # Interne for 2050(Jun Murai)
 * 官民データ推進(2016)
     * Web のアーキテクチャベース
