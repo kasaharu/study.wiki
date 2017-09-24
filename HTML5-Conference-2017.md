@@ -9,3 +9,6 @@
 * [ウェブのための次世代決済法](https://github.com/kasaharu/study/wiki/%E3%82%A6%E3%82%A7%E3%83%96%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E6%AC%A1%E4%B8%96%E4%BB%A3%E6%B1%BA%E6%B8%88%E6%B3%95)
 # その他(資料だけ)
 * [最近の Web パフォーマンス改善について知っておきたいコト](https://speakerdeck.com/ahomu/zui-jin-false-web-pahuomansugai-shan-nituitezhi-tuteokitaikoto)
+* [
+React v16 and beyond React Fiber](https://speakerdeck.com/koba04/react-v16-and-beyond-react-fiber)
+* [The State of Web Components](https://speakerdeck.com/1000ch/the-state-of-web-components)
